@@ -76,7 +76,7 @@ blind-assistance/
 ### 1️⃣ Clone
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Avvud/YAH-VLM.git
 cd blind-assistance
 ```
 

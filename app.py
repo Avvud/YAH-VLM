@@ -10,13 +10,16 @@ import cv2, threading, time, os
 from PIL import Image
 from obstacle_detector import ObstacleDetector
 from supabase import create_client, Client
+from dotenv import load_dotenv
+
+load_dotenv()
 
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 app = Flask(__name__, template_folder=os.path.join(BASE_DIR, "templates"))
 
 # ── supabase ────────────────────────────────────────────────────────────────
-SUPABASE_URL = "https://ptchzijammeqnmmwjizg.supabase.co/"
-SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB0Y2h6aWphbW1lcW5tbXdqaXpnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE2Mzc3MjgsImV4cCI6MjA4NzIxMzcyOH0.JlZagte22OyTm28VQs4PFb_1eSgaQS3Z92iZ39EEq3s"
+SUPABASE_URL = os.getenv("SUPABASE_URL")
+SUPABASE_KEY = os.getenv("SUPABASE_KEY")
 supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 # ── globals ──────────────────────────────────────────────────────────────────
