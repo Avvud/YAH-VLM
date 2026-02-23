@@ -1,0 +1,7 @@
+Flask==3.0.0
+opencv-python==4.8.1.78
+Pillow==10.1.0
+supabase==2.3.0
+torch==2.1.0
+transformers==4.36.0
+qwen-vl-utils==0.0.2
